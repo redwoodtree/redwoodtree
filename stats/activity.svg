@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="GitHub activity, including private repositories">
+
+  <style>
+    .bg { fill: #ffffff; stroke: #d0d7de; }
+    .t  { font: 600 15px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .l  { font: 400 12px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }
+    .v  { font: 600 22px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .s  { font: 400 11px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #59636e; }
+    .track { fill: #eaeef2; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; stroke: #30363d; }
+      .t, .v { fill: #e6edf3; }
+      .l, .s { fill: #9198a1; }
+      .track { fill: #21262d; }
+    }
+  </style>
+
+<rect class="bg" x="0.5" y="0.5" width="494" height="194" rx="6"/>
+<text class="t" x="20" y="32">GitHub activity</text>
+<text class="s" x="20" y="50">Includes private repositories · updated daily</text>
+<text class="v" x="20" y="92">996</text>
+<text class="l" x="20" y="110">contributions, past year</text>
+<text class="v" x="180" y="92">949</text>
+<text class="l" x="180" y="110">commits, past year</text>
+<text class="v" x="340" y="92">1,506</text>
+<text class="l" x="340" y="110">contributions since 2012</text>
+<text class="v" x="20" y="160">24</text>
+<text class="l" x="20" y="178">repositories (23 private)</text>
+<text class="v" x="180" y="160">11</text>
+<text class="l" x="180" y="178">repos pushed in last 90 days</text>
+</svg>
