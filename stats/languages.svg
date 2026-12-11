@@ -21,22 +21,22 @@
 <clipPath id="r"><rect x="20" y="62" width="455" height="10" rx="5"/></clipPath>
 <rect class="track" x="20" y="62" width="455" height="10" rx="5"/>
 <g clip-path="url(#r)">
-<rect x="20.00" y="62" width="161.67" height="10" fill="#F05138"/>
-<rect x="181.67" y="62" width="98.92" height="10" fill="#3572A5"/>
-<rect x="280.60" y="62" width="84.91" height="10" fill="#A97BFF"/>
-<rect x="365.51" y="62" width="49.96" height="10" fill="#3178c6"/>
-<rect x="415.47" y="62" width="40.50" height="10" fill="#ff5a03"/>
-<rect x="455.97" y="62" width="6.08" height="10" fill="#f1e05a"/>
-<rect x="462.05" y="62" width="4.95" height="10" fill="#89e051"/>
-<rect x="467.00" y="62" width="3.73" height="10" fill="#fcb32c"/>
-<rect x="470.73" y="62" width="4.27" height="10" fill="#8b949e"/>
+<rect x="20.00" y="62" width="161.34" height="10" fill="#F05138"/>
+<rect x="181.34" y="62" width="99.45" height="10" fill="#3572A5"/>
+<rect x="280.78" y="62" width="84.74" height="10" fill="#A97BFF"/>
+<rect x="365.52" y="62" width="49.86" height="10" fill="#3178c6"/>
+<rect x="415.38" y="62" width="40.42" height="10" fill="#ff5a03"/>
+<rect x="455.80" y="62" width="6.07" height="10" fill="#f1e05a"/>
+<rect x="461.86" y="62" width="5.15" height="10" fill="#89e051"/>
+<rect x="467.01" y="62" width="3.72" height="10" fill="#fcb32c"/>
+<rect x="470.74" y="62" width="4.26" height="10" fill="#8b949e"/>
 </g>
 <circle cx="25" cy="94" r="5" fill="#F05138"/>
 <text class="l" x="36" y="98">Swift <tspan class="s">35.5%</tspan></text>
 <circle cx="262" cy="94" r="5" fill="#3572A5"/>
-<text class="l" x="273" y="98">Python <tspan class="s">21.7%</tspan></text>
+<text class="l" x="273" y="98">Python <tspan class="s">21.9%</tspan></text>
 <circle cx="25" cy="118" r="5" fill="#A97BFF"/>
-<text class="l" x="36" y="122">Kotlin <tspan class="s">18.7%</tspan></text>
+<text class="l" x="36" y="122">Kotlin <tspan class="s">18.6%</tspan></text>
 <circle cx="262" cy="118" r="5" fill="#3178c6"/>
 <text class="l" x="273" y="122">TypeScript <tspan class="s">11.0%</tspan></text>
 <circle cx="25" cy="142" r="5" fill="#ff5a03"/>
