@@ -21,20 +21,20 @@
 <clipPath id="r"><rect x="20" y="62" width="455" height="10" rx="5"/></clipPath>
 <rect class="track" x="20" y="62" width="455" height="10" rx="5"/>
 <g clip-path="url(#r)">
-<rect x="20.00" y="62" width="156.27" height="10" fill="#F05138"/>
-<rect x="176.27" y="62" width="107.42" height="10" fill="#3572A5"/>
-<rect x="283.70" y="62" width="82.08" height="10" fill="#A97BFF"/>
-<rect x="365.77" y="62" width="51.06" height="10" fill="#3178c6"/>
-<rect x="416.84" y="62" width="39.15" height="10" fill="#ff5a03"/>
-<rect x="455.98" y="62" width="5.88" height="10" fill="#f1e05a"/>
-<rect x="461.86" y="62" width="5.40" height="10" fill="#89e051"/>
-<rect x="467.26" y="62" width="3.61" height="10" fill="#fcb32c"/>
-<rect x="470.87" y="62" width="4.13" height="10" fill="#8b949e"/>
+<rect x="20.00" y="62" width="156.06" height="10" fill="#F05138"/>
+<rect x="176.06" y="62" width="107.91" height="10" fill="#3572A5"/>
+<rect x="283.96" y="62" width="81.96" height="10" fill="#A97BFF"/>
+<rect x="365.93" y="62" width="50.99" height="10" fill="#3178c6"/>
+<rect x="416.92" y="62" width="39.09" height="10" fill="#ff5a03"/>
+<rect x="456.01" y="62" width="5.87" height="10" fill="#f1e05a"/>
+<rect x="461.88" y="62" width="5.40" height="10" fill="#89e051"/>
+<rect x="467.27" y="62" width="3.60" height="10" fill="#fcb32c"/>
+<rect x="470.88" y="62" width="4.12" height="10" fill="#8b949e"/>
 </g>
 <circle cx="25" cy="94" r="5" fill="#F05138"/>
 <text class="l" x="36" y="98">Swift <tspan class="s">34.3%</tspan></text>
 <circle cx="262" cy="94" r="5" fill="#3572A5"/>
-<text class="l" x="273" y="98">Python <tspan class="s">23.6%</tspan></text>
+<text class="l" x="273" y="98">Python <tspan class="s">23.7%</tspan></text>
 <circle cx="25" cy="118" r="5" fill="#A97BFF"/>
 <text class="l" x="36" y="122">Kotlin <tspan class="s">18.0%</tspan></text>
 <circle cx="262" cy="118" r="5" fill="#3178c6"/>
